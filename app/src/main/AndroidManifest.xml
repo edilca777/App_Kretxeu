@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Kretxeu">
+        <activity
+            android:name=".PerfilLuiza"
+            android:exported="false" />
+        <activity
+            android:name=".PerfilLiz"
+            android:exported="false" />
+        <activity
+            android:name=".PerfilMarcelo"
+            android:exported="false" />
+        <activity
+            android:name=".PerfilAmanda"
+            android:exported="false" />
+        <activity
+            android:name=".PerfilIngrid"
+            android:exported="false" />
+        <activity
+            android:name=".PerfilKleidmilson"
+            android:exported="false" />
+        <activity
+            android:name=".PerfilLucas"
+            android:exported="false" />
+        <activity
+            android:name=".VideoChamadaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AudioChamadaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ChatActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PerfilXena"
+            android:exported="false" />
+        <activity
+            android:name=".PerfilCiara"
+            android:exported="false" />
+        <activity
+            android:name=".PerfilBryan"
+            android:exported="false" />
+        <activity
+            android:name=".PerfilLia"
+            android:exported="false" />
+        <activity
+            android:name=".PerfilRouse"
+            android:exported="false" />
+        <activity
+            android:name=".PerfilSugestao"
+            android:exported="false" />
+        <activity
+            android:name=".PerfilCompleto"
+            android:exported="false" />
+        <activity
+            android:name=".ListaPerfis"
+            android:exported="false" />
+        <activity
+            android:name=".Infoopcionais"
+            android:exported="false" />
+        <activity
+            android:name=".PerfilPrincipal"
+            android:exported="false" />
+        <activity
+            android:name=".TermosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CadastroActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

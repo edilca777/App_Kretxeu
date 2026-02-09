@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FCEAEA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- LOGO -->
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_circulo_logo"
+            android:padding="16dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ktx_png" />
+
+        <!-- TÍTULO -->
+        <TextView
+            android:text="Termos &amp; Política de Privacidade"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#E53935"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- TERMOS -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="
+1. Idade mínima:
+O utilizador declara ter 18 anos ou mais para utilizar esta plataforma.\n
+
+2. Uso responsável:
+O utilizador compromete-se a fornecer informações verdadeiras e a respeitar outros membros.
+Não é permitido conteúdo ofensivo, ilegal ou enganoso.\n
+
+3. Conteúdo e interações:
+A plataforma não se responsabiliza por comportamentos ou conteúdos partilhados pelos utilizadores.
+Cada utilizador é responsável pelas suas interações.\n
+
+4. Dados pessoais:
+Recolhemos apenas dados necessários para o funcionamento da aplicação, como perfil, preferências e mensagens.
+Os dados não são vendidos a terceiros.\n
+
+5. Segurança:
+Adotamos medidas de segurança para proteger as informações dos utilizadores, mas não garantimos risco zero.\n
+
+6. Alterações:
+Os termos podem ser atualizados a qualquer momento para melhoria do serviço.
+"
+            android:layout_marginBottom="24dp" />
+
+        <!-- CHECKBOX -->
+        <CheckBox
+            android:id="@+id/cbAceitarTermos"
+            android:text="Li e aceito os Termos e a Política de Privacidade"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+</ScrollView>
+
